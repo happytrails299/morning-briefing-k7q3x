@@ -57,7 +57,6 @@ for j in items:
   <language>en-us</language>
   <itunes:author>Morning AI briefing</itunes:author>
   <itunes:image href="{BASE}cover.png"/>
-  <itunes:block>Yes</itunes:block>
   <itunes:explicit>false</itunes:explicit>
   <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
 {chr(10).join(entries)}
