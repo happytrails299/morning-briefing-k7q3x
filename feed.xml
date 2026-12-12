@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+ <channel>
+  <title>Morning AI briefing</title>
+  <link>https://happytrails299.github.io/morning-briefing-k7q3x/</link>
+  <description>A private daily AI briefing: what matters, why, and what to do.</description>
+  <language>en-us</language>
+  <itunes:author>Morning AI briefing</itunes:author>
+  <itunes:image href="https://happytrails299.github.io/morning-briefing-k7q3x/cover.png"/>
+  <itunes:block>Yes</itunes:block>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
+  <item>
+   <title>Saturday 12 December 2026: Anthropic opens its proactive Claude agent to Team plans</title>
+   <description>Good morning. Here is your AI briefing for Saturday, December the twelfth. This is an updated edition, covering what is new since last night&#x27;s. Today: Anthropic&#x27;s new proactive agent is open to Team plans, a new sharing feature that is on by default for Team accounts, new limits on what Claude can be used for, a warning that scammers now fake live video calls, an exploited flaw in Cisco email security gateways, and one thing to do today. It is a quiet Saturday, so this is a short edition.
+
+- Anthropic opens its proactive Claude agent to Team plans (TechRadar; AI Weekly digest): https://techradar.com/ai-platforms-assistants/anthropic-finally-ends-the-wait-list-for-its-proactive-claude-duet-ai-agent-but-some-users-arent-happy-it-comes-as-a-separate-app
+- A new Claude sharing page is on by default for Team accounts (9to5Mac): https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/
+- Anthropic bans using Claude to probe widely used encryption (TechCrunch; PBS NewsHour): https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/
+- Copilot is reported to be adding in-chat editing of Office documents (Hubsite365; ChangePilot): https://www.hubsite365.com/en-ww/crm-pages/microsoft-365-copilot-december-2026-updates-everything-new.htm
+- Attackers are exploiting a flaw in Cisco email security gateways (CISA, via Cybersecurity News): https://cybersecuritynews.com/cisa-warns-hackers-exploiting-six-security-flaws/
+- Scammers now fake live video calls, Google warns (Google; Better Business Bureau via WTMJ): https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026
+- OpenAI is reported to have released a new model (AI news digests): https://dailyai.report/archive/2026-12-12
+- Anthropic is reported to have started its IPO roadshow (AI Weekly digest): https://aiweekly.co/ai-news-today/edition/2026-12-11
+
+One thing to do today: ask your Claude pilot owner to review three defaults on the plan, Projects, the Microsoft 365 connector, and the new Explore page, and to check whether the Duet agent can be limited, so what Claude can reach and share is your decision.</description>
+   <pubDate>Sat, 12 Dec 2026 14:26:32 +0000</pubDate>
+   <guid isPermaLink="false">2026-12-12-1426</guid>
+   <enclosure url="https://happytrails299.github.io/morning-briefing-k7q3x/episodes/2026-12-12-1426.mp3" length="2538669" type="audio/mpeg"/>
+   <itunes:duration>423</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+ </channel>
+</rss>
