@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+ <channel>
+  <title>Morning AI briefing</title>
+  <link>https://happytrails299.github.io/morning-briefing-k7q3x/</link>
+  <description>A private daily AI briefing: what matters, why, and what to do.</description>
+  <language>en-us</language>
+  <itunes:author>Morning AI briefing</itunes:author>
+  <itunes:image href="https://happytrails299.github.io/morning-briefing-k7q3x/cover.png"/>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
+  <item>
+   <title>Saturday 19 December 2026: Almost everyone uses AI at work, but few have redesigned the work</title>
+   <description>Good morning. Here is your AI briefing for Saturday, December the nineteenth. Today: a large EY study says almost everyone now uses AI at work, but few companies have redesigned the work itself. Microsoft and Amazon join the White House&#x27;s voluntary AI safety pact. For your market, Korn Ferry says about one candidate in four uses AI on unproctored assessments, and it can spot it. For the business, a new sharing page in Claude that is switched on by default for Team accounts. On security, exploited flaws in Acronis backup software and Mitel phone systems, and at home, AI voice and video scams over the holidays. And to finish, Anthropic opens hundreds of biology ideas to outside scientists.
+
+To-do list:
+[ ] Ask IT or our managed service provider whether we use Acronis Backup or Mitel MiCollab, and confirm patches are applied
+[ ] Ask our Claude admin whether the Explore sharing page is on, and agree a share-tools-never-client-material rule with the pilot group
+[ ] Ask our reseller which Copilot Business promotion applies, when it ends, and whether usage billing will be on for us
+[ ] Ask our assessment lead whether our test publishers offer AI-use warnings or detection for unproctored testing
+[ ] Add a clear no-AI-use notice to candidate instructions for unproctored assessments
+[ ] Pick one finance or operations process and check whether it was redesigned for Copilot or AI was just added on
+[ ] Share the EY Work Reimagined findings with the VP-PRP group as a discussion starter on redesigning work
+[ ] Agree a family emergency code word and a call-back rule before sending money
+
+- Almost everyone uses AI at work, but few have redesigned the work (EY press release, company-published survey; The Register): https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned
+- Microsoft and Amazon join the White House AI safety pact (CNBC; Seattle Times): https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html
+- One candidate in four uses AI on unproctored assessments, Korn Ferry says (Korn Ferry Institute, company-published; Talogy): https://www.kornferry.com/institute/can-we-tell-when-ai-takes-an-assessment
+- Claude adds a company sharing page, on by default for Team plans (9to5Mac, secondary): https://9to5mac.com/2026/12/15/anthropic-launches-explore-for-sharing-claude-tools-at-work/
+- Copilot billing: check the promotion and the usage billing date (Microsoft Partner Center announcements; Sherweb, reseller blog): https://www.sherweb.com/blog/microsoft-ecosystem/microsoft-updates-msps-december-2026/
+- Exploited flaws in Acronis backup and Mitel phone systems (CISA; Mitel and Acronis advisories, via security press): https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog
+- Holiday scams now use cloned voices and live fake video (Better Business Bureau, via WTMJ and KWQC; FBI El Paso, via KVIA; Security Boulevard): https://kvia.com/news/top-stories/2026/12/18/fbi-el-paso-explains-how-ai-is-helping-create-scams-during-holidays
+- More narrow AI coaches arrive (Company announcements, via trade press): https://wisevoter.com/world/us/2026/12/08/oreilly-launches-coach-ai-learning
+- Real-time voice and video AI enters preview (AI news digests, secondary): https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/
+- Hundreds of AI biology ideas, opened up for scientists to test (Anthropic, company claims; Nature; SiliconANGLE): https://www.nature.com/articles/d41586-026-04156-y
+
+One thing to do today: ask IT or your managed service provider whether the firm uses Acronis backup or Mitel phone systems, and confirm this week&#x27;s patches are applied.</description>
+   <pubDate>Sat, 19 Dec 2026 11:48:38 +0000</pubDate>
+   <guid isPermaLink="false">2026-12-19-1148</guid>
+   <enclosure url="https://happytrails299.github.io/morning-briefing-k7q3x/episodes/2026-12-19-1148.mp3" length="4008765" type="audio/mpeg"/>
+   <itunes:duration>668</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Friday 18 December 2026: Four states sue AI labs to pause high-risk models</title>
+   <description>Good morning. Here is your AI briefing for Friday, December the eighteenth. Today: four states sue the biggest AI labs to pause their riskiest models. Surveys show companies handing real decisions to AI agents, with few able to undo a mistake. For your market, new numbers on how psychologists use AI. For the business, Claude gets voice features, Claude&#x27;s admin console now covers its Office add-ins, and Copilot&#x27;s licensing rules shift. On security, a phishing kit that takes over Microsoft 365 accounts in seconds, and new exploited flaws. Then one thing to do today.
+
+To-do list:
+[ ] Ask IT to confirm phishing response revokes all Microsoft 365 sessions and removes unknown sign-in methods, not just resets passwords
+[ ] Ask IT whether passkeys or phishing-resistant sign-in can be required for partners and finance staff
+[ ] Ask our Microsoft admin or reseller whether a Copilot Credits spending policy is on, and cap it until we decide
+[ ] Ask our Claude admin to review the security center settings for Claude in Office against Anthropic&#x27;s recommendations
+[ ] Remind the AI pilot group that client material stays in the firm&#x27;s Claude account, never personal accounts
+[ ] Ask our psychologists informally which AI tools they already use for assessment report work
+[ ] Write an owner, permissions and undo plan for any Copilot or Claude agent before it acts without approval
+[ ] Ask IT or our managed service provider whether we use Barracuda email gateways or Drupal, and confirm patches
+[ ] Have counsel confirm Colorado&#x27;s AI law start date and check our AI use statement covers it
+[ ] Discuss with the VP-PRP group how we would respond if a key AI vendor had to pause or change
+
+- Four states sue AI labs to pause high-risk models (ABC News Australia; Interesting Engineering; other early reports): https://www.abc.net.au/news/2026-12-17/us-states-sue-ai-giants-over-high-risk-models/107509656
+- Companies hand decisions to AI agents, but few can undo mistakes (EY, company-published survey; FM Magazine; Ory, vendor research): https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth
+- More psychologists use AI at work, but stay wary (APA press release and practitioner survey report): https://www.apa.org/news/press/releases/2026/12/psychologists-wary-chatbots
+- Claude gets voice dictation and voice-driven tasks (CNBC; TechCrunch; MacRumors): https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/
+- Claude&#x27;s admin console now covers Claude inside Word, Excel and Outlook (Anthropic changelog, company-published): https://claude.com/changelog/security-center-covers-microsoft-365
+- Copilot licensing: no base subscription needed, and pay-as-you-go credits coming (Microsoft Partner Center announcements; MetrixData 360; changepilot): https://learn.microsoft.com/en-us/partner-center/announcements/2026-december
+- Hiring law check: what is in force heading into twenty twenty seven (Constangy employment law newsletter; PYMNTS; law trackers, secondary): https://www.constangy.com/newsroom/newsletters/ai-across-the-employment-life-cycle-where-employers-stand-heading-into-2027
+- A phishing kit takes over Microsoft 365 accounts in eighteen seconds (Huntress research, via TechRadar and Security Boulevard; Guardio, via BleepingComputer): https://www.techradar.com/pro/security/resetting-the-password-is-not-enough-this-new-phishing-kit-can-hijack-microsoft-accounts-in-as-little-as-18-seconds
+- Three more exploited flaws, including Barracuda email gateways (CISA; Security Affairs): https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog
+- Google settles with the FTC over children&#x27;s privacy (AI news digests, secondary): https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/
+- Study: AI assistants slowed experienced developers (AI news digests, secondary): https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/
+
+One thing to do today: ask IT to confirm that when an account may be phished, they revoke all sessions and remove unknown sign-in methods, not just reset the password.</description>
+   <pubDate>Fri, 18 Dec 2026 11:50:41 +0000</pubDate>
+   <guid isPermaLink="false">2026-12-18-1150</guid>
+   <enclosure url="https://happytrails299.github.io/morning-briefing-k7q3x/episodes/2026-12-18-1150.mp3" length="4354221" type="audio/mpeg"/>
+   <itunes:duration>725</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Thursday 17 December 2026: Claude models switched on inside Copilot for organizations that had not chosen</title>
+   <description>Good morning. Here is your AI briefing for Thursday, December the seventeenth. Today: Microsoft has switched Claude models on inside Copilot for many organizations that had not chosen, which matters for both of your AI tools at once. Anthropic publishes new numbers on AI and productivity. And new surveys on how employees see AI as a manager. For your market, the American Psychological Association on AI in assessment report writing. For the business, Salesforce comes to Claude, and a California rule on automated decisions arrives in two weeks. On security, a record day of new exploited flaws, including Cisco firewalls, and another attack that looks AI-driven. At home, a voice cloning company pulls back after pressure from Congress. Then one thing to do today.
+
+To-do list:
+[ ] Ask our Microsoft admin whether Anthropic is enabled as a subprocessor in Copilot and confirm the data retention option is off
+[ ] Decide with the AI pilot team whether to keep Claude models on inside Copilot
+[ ] Ask IT or our managed service provider whether we run Cisco ASA, Firepower or Citrix NetScaler, and confirm they are patched this week
+[ ] Share Anthropic&#x27;s December Economic Index with the VP-PRP group and ask which of their tasks are most exposed
+[ ] Ask our lead psychologist to read the APA report on AI in assessment and draft a firm statement on AI in reports
+[ ] Ask our Claude admin to test Salesforce in Claude with two pilot members, with write and delete tools set to ask first
+[ ] Have counsel confirm California&#x27;s January automated decision rules and add California to our AI use statement
+[ ] Agree a family code word and a call-back rule for urgent money requests
+
+- Claude models switched on inside Copilot for organizations that had not chosen (Microsoft Message Center notice, via M365 Admin and msmessagecenter; Microsoft Learn): https://learn.microsoft.com/en-us/copilot/microsoft-365/connect-to-ai-subprocessor
+- Anthropic: productivity is rising faster where AI is used most, jobs not yet affected (Anthropic, company research; coverage by AlphaSignal and The Circuitry): https://www.anthropic.com/research/economic-index-december-2026-report
+- Employees, managers and AI agents: three new surveys (Fortune, on Glean&#x27;s Work AI Index; EY survey, company-published): https://fortune.com/2026/12/14/managers-ai-bosses-what-to-automate-augment-glean-work-ai/
+- Psychologists&#x27; association: report writing is where AI is entering assessment (APA Monitor on Psychology; Child Mind Institute, Harvard and MIT study, as reported): https://www.apa.org/monitor/2026/11-12/ai-psychological-assessment
+- Salesforce now works inside Claude for Team and Enterprise plans (Anthropic changelog and help center, company-published): https://claude.com/changelog/salesforce-in-claude-is-generally-available
+- California&#x27;s rules on automated decisions start in two weeks (Workable and Sheppard Mullin employment law summaries): https://www.sheppard.com/insights/blogs/the-machine-learning-curve-2026-national-ai-employment-law-updates
+- A record twenty two exploited flaws in one day, including Cisco firewalls (CISA; SecurityWeek; Sulat): https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog
+- Another attack that looks AI-driven, this time on Citrix (The Hacker News, citing Defused Cyber): https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html
+- A voice cloning company pulls back after pressure from a senator (Axios; WTMJ, citing the Better Business Bureau): https://www.axios.com/2026/12/17/speechify-senate-ai-voice-scams-probe
+- OpenAI launches a voice agent that controls a Mac (AI Weekly digest, secondary): https://aiweekly.co/ai-news-today/edition/2026-12-16
+- Google makes Gemini&#x27;s computer-use agent free in the US (AI news digests, secondary): https://aiweekly.co/ai-news-today/edition/2026-12-16
+
+One thing to do today: ask your Microsoft admin whether Claude models are now switched on inside Copilot, and make sure Anthropic&#x27;s thirty-day data retention option is off.</description>
+   <pubDate>Thu, 17 Dec 2026 11:49:32 +0000</pubDate>
+   <guid isPermaLink="false">2026-12-17-1149</guid>
+   <enclosure url="https://happytrails299.github.io/morning-briefing-k7q3x/episodes/2026-12-17-1149.mp3" length="4210221" type="audio/mpeg"/>
+   <itunes:duration>701</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Wednesday 16 December 2026: AI-assisted hackers hit about eighty US agencies within a day of a Microsoft patch</title>
+   <description>Good morning. Here is your AI briefing for Wednesday, December the sixteenth. Today: hackers using an AI tool broke into dozens of US government agencies within hours of a Microsoft patch, which says a lot about how fast attacks now move. Anthropic gives Claude Enterprise a setting that picks the model for each chat. For your market, a coaching company&#x27;s own numbers on where AI coaches help and where human coaches still win. For the business, Colorado&#x27;s AI hiring rules have a new enforcement date, and Copilot billing changes are pushed back. On security, two server flaws to check with IT, and a reminder about Copilot reading your inbox. At home, voice clones are being used to fool bank call centers. Then one thing to do today.
+
+To-do list:
+[ ] Ask IT or our managed service provider whether we or our hosts run IIS or VMware vCenter, and confirm December patches, restarts and intrusion checks
+[ ] Agree with IT that critical internet-facing patches are installed within days, not weeks
+[ ] Ask our Claude admin whether the Auto model router applies to our plan and how long it keeps routing data
+[ ] Add the AI-speeds-up-attackers story to the next VP-PRP agenda as a leadership discussion
+[ ] Ask our coaching lead whether to offer a blended human-plus-AI coaching option for managers
+[ ] Write a one-paragraph statement per service line on how AI is used, ready for Colorado clients before January
+[ ] Ask our Microsoft partner whether usage-based Copilot billing will apply to our subscription next year
+[ ] Add a Copilot usage charges line to the finance dashboard
+[ ] Ask our Microsoft admin to restrict Copilot access to SharePoint sites holding assessment results and coaching notes
+[ ] Ask my bank to add a verbal password or phone PIN and alerts for new payees
+
+- AI-assisted hackers hit about eighty US agencies within a day of a Microsoft patch (TechCrunch; Reuters, via The Next Web and Insurance Business; Infrawatch and SOCRadar, as reported): https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/
+- Claude Enterprise can now choose the model for each chat (Anthropic changelog, company-published; The Next Web; Let&#x27;s Data Science): https://claude.com/changelog/auto-model-router-beta
+- A coaching company&#x27;s data on where AI coaches help and where people still win (EZRA, company-reported, via IT Brief; Growthspace and Boon comparison guides): https://itbrief.news/story/ezra-launches-new-ai-coaching-service-for-managers
+- Colorado&#x27;s AI hiring rules: compliance in January, enforcement later (Bloomberg Law; StateScoop; Jones Walker law firm): https://news.bloomberglaw.com/daily-labor-report/colorado-delays-enforcement-of-ai-hiring-disclosure-law-to-april
+- Copilot pay-as-you-go billing pushed back to early next year (Microsoft Partner Center announcements; Sherweb): https://learn.microsoft.com/en-us/partner-center/announcements/2026-december
+- Dan Martell on AI busywork that looks like productivity (Dan Martell, YouTube): https://www.youtube.com/watch?v=j35Rmbqws0M
+- Two server flaws under attack: IIS and VMware vCenter (CISA; Qualys; Huntress; Security Affairs): https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog
+- A reminder that Copilot reads email you have not opened (Cato Networks research, company-published; Bleeping Computer): https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/
+- Voice clones are being used to get past bank phone checks (Daily Scout security roundup; Tech Times, citing a Minnesota sheriff&#x27;s office): https://www.techtimes.co.uk/ai-voice-scam-fake-bail-money-minnesota-1810935
+- A bill to give Commerce say over powerful AI releases (AI news digests, secondary): https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-15-2026/
+
+One thing to do today: send IT or your managed service provider one question, do we or anyone hosting our data run IIS or VMware vCenter, and if so, are the December updates installed and the servers checked for intrusion?</description>
+   <pubDate>Wed, 16 Dec 2026 11:46:49 +0000</pubDate>
+   <guid isPermaLink="false">2026-12-16-1146</guid>
+   <enclosure url="https://happytrails299.github.io/morning-briefing-k7q3x/episodes/2026-12-16-1146.mp3" length="4140813" type="audio/mpeg"/>
+   <itunes:duration>690</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Tuesday 15 December 2026: The EEOC votes to scrap its 1978 rules on validating selection tests</title>
+   <description>Good morning. Here is your AI briefing for Tuesday, December the fifteenth. Today: the federal government&#x27;s main rulebook for validating selection tests is being withdrawn, which touches the heart of your assessment work. Microsoft&#x27;s president warns that AI agents are getting harder to oversee, and a large survey backs him up. For the business, a Copilot setting that decides whether Claude models run inside Copilot, and a round of small Claude admin changes. On security, an exploited Exchange flaw with an uncertain fix, and police take down much of a ransomware gang that preys on smaller firms. At home, scammers now join video calls wearing someone else&#x27;s face. Then one thing to do today.
+
+- The EEOC votes to scrap its 1978 rules on validating selection tests (EEOC announcement; Seyfarth Shaw; DirectEmployers Association; National Law Review): https://www.eeoc.gov/newsroom/eeoc-approves-final-rule-rescinding-uniform-guidelines-employee-selection-procedures
+- Microsoft&#x27;s president warns AI agents are slipping past human oversight (PBS NewsHour; Axios; Snopes fact-check; EY survey with Oxford Economics, company-reported): https://www.pbs.org/newshour/show/safety-needs-to-catch-up-microsoft-president-urges-action-on-ai-risks
+- Check the Copilot setting that lets Claude models run inside Copilot (Microsoft message center notice via M365 Admin and 2toLead; secondary admin blogs): https://m365admin.handsontek.net/action-may-required-claude-models-copilot-coming-eu-data-boundary-will-enabled-default/
+- A round of small Claude changes for business accounts (Releasebot and Claudaily release trackers, citing Anthropic release notes; Anthropic&#x27;s Duet announcement): https://releasebot.io/updates/anthropic/claude
+- An exploited Exchange flaw may still lack a full fix (Bleeping Computer; CISA; Windows Forum): https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/
+- Police disrupt the Akira ransomware gang (Europol; National Crime Agency, via ITV News; Help Net Security; CyberScoop): https://www.europol.europa.eu/media-press/newsroom/news/ransomware-group-akira-targeted-in-global-operation
+- Scammers are now joining video calls with a borrowed face (Google fraud and scams advisory, company-published; Better Business Bureau via WTMJ): https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026
+- An update on the encryption story (Axios; Dataconomy): https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic
+- Most tech leaders cannot say what their AI agents cost (Klique press release, company-reported): https://www.financialcontent.com/article/accwirecq-2026-12-10-blank-checks-for-ai-agents-87-of-enterprise-tech-leaders-cant-tell-the-cfo-what-ai-agents-cost-today-klique-survey-finds
+- Copilot no longer requires a base Microsoft 365 license (Microsoft Partner Center; Windows Forum): https://learn.microsoft.com/en-us/partner-center/announcements/2026-december
+
+One thing to do today: send the EEOC news to the psychologist who leads assessment, and ask for a short note on how the firm documents validity and fairness for promotion and succession work, so you can explain to clients why that standard still matters.</description>
+   <pubDate>Tue, 15 Dec 2026 03:09:53 +0000</pubDate>
+   <guid isPermaLink="false">2026-12-15-0309</guid>
+   <enclosure url="https://happytrails299.github.io/morning-briefing-k7q3x/episodes/2026-12-15-0309.mp3" length="4092285" type="audio/mpeg"/>
+   <itunes:duration>682</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Monday 14 December 2026: The White House orders agencies to use AI for cyber defense</title>
+   <description>Good morning. Here is your AI briefing for Monday, December the fourteenth. Today: the White House orders federal agencies to use AI to defend their networks, and asks businesses to share more about attacks. California prepares an emergency off switch for dangerous AI, and tells its agencies to replace weak encryption. For your Claude pilot, two admin decisions are due, one on letting Claude edit Microsoft 365 files and one on a new version of Projects. The American Psychological Association has published a hard look at AI in assessment. On security, attackers are hitting firewalls from Palo Alto Networks and Fortinet, and at home, the FBI warns about holiday scams that use AI to fake voices. Then one thing to do today.
+
+- The White House orders agencies to use AI for cyber defense (Axios; Bloomberg; Federal News Network): https://www.axios.com/2026/12/11/trump-orders-agencies-ai-cyber-defense
+- California prepares an emergency off switch for dangerous AI (California governor&#x27;s executive order, via The State of AI and other outlets; Help Net Security; Bleeping Computer): https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/
+- Claude&#x27;s Microsoft 365 connector needs an admin decision before it can edit files (IT-Connect; AI Codex; Digital Applied, citing Anthropic help pages): https://www.it-connect.tech/claudes-microsoft-365-connector-changes-on-december-9-2026-what-admins-need-to-know/
+- A new version of Claude Projects is switching on for Team plans (AI Codex, citing Anthropic help pages; dates unconfirmed): https://www.aicodex.to/articles/claude-projects-team-enterprise-admin
+- The American Psychological Association takes a hard look at AI in assessment (APA Monitor on Psychology; PAR; PsychAssist press release): https://www.apa.org/monitor/2026/11-12/ai-psychological-assessment
+- Attackers are exploiting flaws in common business firewalls (CISA; Networks Asia): https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog
+- The FBI warns holiday scammers are faking voices and phone numbers (FBI field offices and U.S. Postal Inspection Service, via local news): https://abc3340.com/news/abc-3340-news-iteam/fbi-postal-inspectors-warn-scammers-are-cashing-in-on-the-holiday-rush
+- A Texas bill on AI hiring tools is moving (Law Signals tracker): https://lawsignals.com/employment-labor/workplace-tech-laws
+- Managers are spending more time checking AI&#x27;s work (American Management Association; Monday.com survey): https://techcrunch.com/2026/10/21/ai-promises-productivity-but-for-managers-its-mostly-a-headache-for-now-says-new-survey/
+- Claude Design&#x27;s standalone site closes today (Anthropic, via release trackers): https://www.claudaily.com/news/claude-ai-updates-december-2026
+
+One thing to do today: send your IT provider three questions. Which firewall do we run and is it patched? What do we expose to the internet that we could switch off? And is our Claude Microsoft 365 connector still read-only?</description>
+   <pubDate>Tue, 15 Dec 2026 03:01:32 +0000</pubDate>
+   <guid isPermaLink="false">2026-12-15-0301</guid>
+   <enclosure url="https://happytrails299.github.io/morning-briefing-k7q3x/episodes/2026-12-15-0301.mp3" length="3967437" type="audio/mpeg"/>
+   <itunes:duration>661</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Saturday 12 December 2026: Anthropic opens its proactive Claude agent to Team plans</title>
+   <description>Good morning. Here is your AI briefing for Saturday, December the twelfth. This is an updated edition, covering what is new since last night&#x27;s. Today: Anthropic&#x27;s new proactive agent is open to Team plans, a new sharing feature that is on by default for Team accounts, new limits on what Claude can be used for, a warning that scammers now fake live video calls, an exploited flaw in Cisco email security gateways, and one thing to do today. It is a quiet Saturday, so this is a short edition.
+
+- Anthropic opens its proactive Claude agent to Team plans (TechRadar; AI Weekly digest): https://techradar.com/ai-platforms-assistants/anthropic-finally-ends-the-wait-list-for-its-proactive-claude-duet-ai-agent-but-some-users-arent-happy-it-comes-as-a-separate-app
+- A new Claude sharing page is on by default for Team accounts (9to5Mac): https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/
+- Anthropic bans using Claude to probe widely used encryption (TechCrunch; PBS NewsHour): https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/
+- Copilot is reported to be adding in-chat editing of Office documents (Hubsite365; ChangePilot): https://www.hubsite365.com/en-ww/crm-pages/microsoft-365-copilot-december-2026-updates-everything-new.htm
+- Attackers are exploiting a flaw in Cisco email security gateways (CISA, via Cybersecurity News): https://cybersecuritynews.com/cisa-warns-hackers-exploiting-six-security-flaws/
+- Scammers now fake live video calls, Google warns (Google; Better Business Bureau via WTMJ): https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026
+- OpenAI is reported to have released a new model (AI news digests): https://dailyai.report/archive/2026-12-12
+- Anthropic is reported to have started its IPO roadshow (AI Weekly digest): https://aiweekly.co/ai-news-today/edition/2026-12-11
+
+One thing to do today: ask your Claude pilot owner to review three defaults on the plan, Projects, the Microsoft 365 connector, and the new Explore page, and to check whether the Duet agent can be limited, so what Claude can reach and share is your decision.</description>
+   <pubDate>Sat, 12 Dec 2026 14:26:32 +0000</pubDate>
+   <guid isPermaLink="false">2026-12-12-1426</guid>
+   <enclosure url="https://happytrails299.github.io/morning-briefing-k7q3x/episodes/2026-12-12-1426.mp3" length="2538669" type="audio/mpeg"/>
+   <itunes:duration>423</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+ </channel>
+</rss>

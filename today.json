@@ -1,0 +1,126 @@
+{
+ "date": "Saturday 19 December 2026",
+ "intro": "Good morning. Here is your AI briefing for Saturday, December the nineteenth. Today: a large EY study says almost everyone now uses AI at work, but few companies have redesigned the work itself. Microsoft and Amazon join the White House's voluntary AI safety pact. For your market, Korn Ferry says about one candidate in four uses AI on unproctored assessments, and it can spot it. For the business, a new sharing page in Claude that is switched on by default for Team accounts. On security, exploited flaws in Acronis backup software and Mitel phone systems, and at home, AI voice and video scams over the holidays. And to finish, Anthropic opens hundreds of biology ideas to outside scientists.",
+ "sections": [
+  {
+   "name": "The big picture",
+   "items": [
+    {
+     "h": "Almost everyone uses AI at work, but few have redesigned the work",
+     "t": "EY's twenty twenty six Work Reimagined study, released this month, surveyed twenty one thousand five hundred employees in more than seventy countries in August and September. Ninety five percent now use AI at work, up from seventy five percent in twenty twenty four. But only thirty five percent say their organization has redesigned workflows around it. And fifty eight percent expect that checking an AI agent's work will take more effort than doing the task themselves. The Register points out that consultancies like EY have a reason to argue that more work remains. These are EY's own survey findings.",
+     "w": "Why it matters to you: this is the gap between giving everyone Copilot and getting value from it, and it is the conversation your clients' executives are having now. It is also a coaching and strategic planning opening: redesigning roles and teams around AI is organizational psychology work. What to do: pick one process in finance or operations where Copilot is used, and ask whether the work was redesigned or AI was simply added on top. Share the study with the VP-PRP group as a discussion starter.",
+     "s": "EY press release, company-published survey; The Register",
+     "u": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
+    },
+    {
+     "h": "Microsoft and Amazon join the White House AI safety pact",
+     "t": "CNBC and the Seattle Times report that Microsoft and Amazon have joined the White House's voluntary accord on advanced AI, which six companies, including Anthropic, Google, OpenAI and Meta, signed in September. Signers agree to monitor models for safety risks, keep internal safety teams, bring in independent auditors, and give a board committee oversight. It is not binding. There is no regulator, and no fines. Critics call it toothless.",
+     "w": "Why it matters to you: both of your AI vendors are now inside the same voluntary framework, so it no longer separates Copilot from Claude in the pilot comparison. Coming two days after four states sued the big labs, it shows Washington preferring promises while states push for enforcement. What to do: nothing operational. When you assess AI vendors, rely on contract terms and data protection commitments, not on pledges like this one.",
+     "s": "CNBC; Seattle Times",
+     "u": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
+    }
+   ]
+  },
+  {
+   "name": "Your market",
+   "items": [
+    {
+     "h": "One candidate in four uses AI on unproctored assessments, Korn Ferry says",
+     "t": "A Korn Ferry Institute article reports that nearly one in four candidates who took an unproctored pre-hire assessment in late twenty twenty five said they used a generative AI tool somewhere in the process. Korn Ferry says it built a model that spots AI-completed personality assessments with ninety eight percent accuracy on test data, across about twenty four thousand cases, by looking at how people and AI make trade-offs between forced-choice statements. It is adding a detection flag to its platform. A simple warning helped: AI use fell from twenty three percent to eleven when candidates were told not to use it. The publication date is not clear, and these are the company's own figures. The test publisher Talogy also posted guidance this month on four ways to reduce AI cheating.",
+     "w": "Why it matters to you: if candidates can hand a personality or reasoning test to a chatbot, the validity of the data your psychologists interpret is at stake, especially for remote, unproctored testing. It is also an edge for you: a psychologist interview and integrated judgment are harder to fake. What to do: ask your assessment lead whether the publishers of the instruments you use, such as the CPI, Watson-Glaser, MQ and LEA, now offer AI-use warnings or detection, and add a clear no-AI notice to candidate instructions.",
+     "s": "Korn Ferry Institute, company-published; Talogy",
+     "u": "https://www.kornferry.com/institute/can-we-tell-when-ai-takes-an-assessment"
+    }
+   ]
+  },
+  {
+   "name": "Running the business",
+   "items": [
+    {
+     "h": "Claude adds a company sharing page, on by default for Team plans",
+     "t": "Anthropic launched Explore on December the fifteenth, a page for finding tools and creations that colleagues have built with Claude. Each Team and Enterprise company gets its own page. According to reporting by nine to five Mac, it is switched on by default for Team accounts, while Enterprise owners must turn it on. This comes from secondary coverage, not Anthropic's own pages.",
+     "w": "Why it matters to you: sharing good prompts and tools is exactly how a pilot spreads. But a default-on sharing page is also a place where something built around a client's data could be seen by more colleagues than intended. What to do: ask your Claude administrator whether Explore is on for the firm's account, and agree a simple rule for the pilot group: share tools, never client material.",
+     "s": "9to5Mac, secondary",
+     "u": "https://9to5mac.com/2026/12/15/anthropic-launches-explore-for-sharing-claude-tools-at-work/"
+    },
+    {
+     "h": "Copilot billing: check the promotion and the usage billing date",
+     "t": "A Microsoft partner notice says the Copilot Business promotion is extended to June twenty twenty seven, while the reseller Sherweb describes a fifteen percent promotion ending December the thirty first. Sherweb also says usage-based billing will be on by default for new Copilot Business subscriptions bought through resellers from January twenty twenty seven. The sources conflict on dates.",
+     "w": "Why it matters to you: if you plan to add or renew Copilot licenses, the promotion date could change the price, and default-on usage billing could add charges you did not plan for. What to do: before year end, ask your reseller which Copilot promotion applies to you, when it ends, and whether usage billing will be switched on for your subscription.",
+     "s": "Microsoft Partner Center announcements; Sherweb, reseller blog",
+     "u": "https://www.sherweb.com/blog/microsoft-ecosystem/microsoft-updates-msps-december-2026/"
+    }
+   ]
+  },
+  {
+   "name": "Security watch, at work",
+   "items": [
+    {
+     "h": "Exploited flaws in Acronis backup and Mitel phone systems",
+     "t": "On December the eighteenth, CISA added ten actively exploited flaws to its catalog. Eight are in Mitel MiCollab, a business phone and collaboration system, and the worst are rated nine point nine out of ten. Two are in Acronis Backup, each rated eight point eight. Mitel and Acronis have both published fixes.",
+     "w": "Why it matters to you: backup software is what saves a small firm from ransomware, so a flaw there matters more than usual. And Acronis is common with small businesses and managed service providers. What to do: ask IT or your managed service provider today whether the firm, or anyone acting for it, uses Acronis or Mitel, and if so, confirm the patches are applied.",
+     "s": "CISA; Mitel and Acronis advisories, via security press",
+     "u": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+    }
+   ]
+  },
+  {
+   "name": "Security watch, at home",
+   "items": [
+    {
+     "h": "Holiday scams now use cloned voices and live fake video",
+     "t": "The Better Business Bureau's holiday scam lists put AI voice cloning at the top: a caller sounds like a grandchild or other relative who claims an accident, a hospital stay or an arrest, and needs money now. The FBI's El Paso office spoke about AI-driven holiday scams on December the eighteenth and advised paying online with credit cards rather than debit cards. A Google fraud advisory is reported to describe scammers using live face-swapping and voice cloning to appear briefly on video calls. A few seconds of audio can be enough to copy a voice.",
+     "w": "Why it matters to you: a familiar voice, or even a face on a video call, no longer proves who you are talking to. Family gatherings are a good moment to set a plan. What to do: agree a family code word for emergencies, and make it a habit to hang up and call back on a number you already know before sending any money.",
+     "s": "Better Business Bureau, via WTMJ and KWQC; FBI El Paso, via KVIA; Security Boulevard",
+     "u": "https://kvia.com/news/top-stories/2026/12/18/fbi-el-paso-explains-how-ai-is-helping-create-scams-during-holidays"
+    }
+   ]
+  },
+  {
+   "name": "Also worth knowing",
+   "items": [
+    {
+     "h": "More narrow AI coaches arrive",
+     "t": "Practis launched an AI coach for field sales teams, ChurnZero an AI hub that scores customer calls, and O'Reilly an AI learning coach for teams, with wider release planned for early twenty twenty seven.",
+     "w": "Watch: these coach skills, not leaders, but they are training clients to expect coaching on demand.",
+     "s": "Company announcements, via trade press",
+     "u": "https://wisevoter.com/world/us/2026/12/08/oreilly-launches-coach-ai-learning"
+    },
+    {
+     "h": "Real-time voice and video AI enters preview",
+     "t": "Thinking Machines put a model that can listen, speak and handle video and screen sharing at once into a limited US preview, according to AI news digests.",
+     "w": "Watch: live conversational AI is the technology behind both better AI coaches and better deepfakes.",
+     "s": "AI news digests, secondary",
+     "u": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
+    }
+   ]
+  },
+  {
+   "name": "The good side of AI",
+   "items": [
+    {
+     "h": "Hundreds of AI biology ideas, opened up for scientists to test",
+     "t": "Anthropic has published Claude Conjectures, an open catalog of about two hundred seventy candidate discoveries in biology. Its molecular biology team ran thousands of Claude agents over two months through public genome and protein data, and scientists reviewed about two thousand leads to pick the final set. In early lab tests, four of twenty four proteins tested behaved as predicted. One idea suggests bacteria called Wolbachia may make targeted DNA changes in moths and butterflies. Anthropic is offering up to one hundred million dollars in grants for academic and nonprofit labs to test them. Anthropic says plainly that some ideas will turn out wrong. These are the company's own claims, covered by Nature.",
+     "w": "Why it's encouraging: rather than keeping the results, the ideas are published openly, admitted to be unproven, and handed to independent scientists with money to check them. That is AI used the way good science works: suggest, then test.",
+     "s": "Anthropic, company claims; Nature; SiliconANGLE",
+     "u": "https://www.nature.com/articles/d41586-026-04156-y"
+    }
+   ]
+  }
+ ],
+ "todo": "One thing to do today: ask IT or your managed service provider whether the firm uses Acronis backup or Mitel phone systems, and confirm this week's patches are applied.",
+ "actions": [
+  "Ask IT or our managed service provider whether we use Acronis Backup or Mitel MiCollab, and confirm patches are applied",
+  "Ask our Claude admin whether the Explore sharing page is on, and agree a share-tools-never-client-material rule with the pilot group",
+  "Ask our reseller which Copilot Business promotion applies, when it ends, and whether usage billing will be on for us",
+  "Ask our assessment lead whether our test publishers offer AI-use warnings or detection for unproctored testing",
+  "Add a clear no-AI-use notice to candidate instructions for unproctored assessments",
+  "Pick one finance or operations process and check whether it was redesigned for Copilot or AI was just added on",
+  "Share the EY Work Reimagined findings with the VP-PRP group as a discussion starter on redesigning work",
+  "Agree a family emergency code word and a call-back rule before sending money"
+ ],
+ "outro": "That's your briefing. Have a good day.",
+ "minutes": 11,
+ "v": "1797680759",
+ "mp3": "episodes/2026-12-19-1148.mp3"
+}

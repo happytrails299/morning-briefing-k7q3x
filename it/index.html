@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>CMA IT daily briefing</title>
+<link rel="apple-touch-icon" href="cover.png">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1419);--ink:light-dark(#101820,#eef2f6);--grey:light-dark(#5c6670,#9aa5b1);--line:light-dark(#d5dbe1,#2c3640);--navy:#0b2545;--teal:#0f9d84;--btn:light-dark(#0b2545,#13c4a3);--btnink:light-dark(#fff,#0b2545)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:760px;margin:0 auto;padding:0 18px 60px}
+header{background:var(--navy);color:#fff;margin:0 -18px;padding:26px 18px 22px;border-top:8px solid #13c4a3}
+h1{margin:0;font-size:clamp(28px,7vw,40px);line-height:1.1}
+.date{margin:6px 0 0;color:#cfe3ff}
+audio{width:100%;margin:20px 0 4px}
+h2{font-size:22px;margin:34px 0 8px;padding-top:10px;border-top:3px solid var(--ink)}
+h3{font-size:18px;line-height:1.3;margin:0 0 6px}
+.sub{color:var(--grey);font-size:15px;margin:0 0 10px}
+ul.tasks{list-style:none;margin:0 0 16px;padding:0}
+ul.tasks li{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--line)}
+ul.tasks input{width:24px;height:24px;margin-top:1px;flex:none;accent-color:var(--teal)}
+ul.tasks li.done label{text-decoration:line-through;color:var(--grey)}
+button,.b{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;font:700 16px system-ui,sans-serif;border-radius:8px;border:0;background:var(--btn);color:var(--btnink);text-decoration:none;cursor:pointer}
+.b.s{background:none;color:var(--ink);border:2px solid var(--line)}
+button:focus-visible,.b:focus-visible,input:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+#copied{color:var(--grey);font-size:15px;margin:10px 0 0}
+#copybox{width:100%;min-height:170px;margin-top:10px;font:15px/1.5 system-ui,sans-serif;background:var(--bg);color:var(--ink);border:2px solid var(--line);border-radius:6px;padding:8px}
+details{border:1px solid var(--line);border-radius:8px;padding:4px 14px;margin:14px 0}
+summary{font-weight:700;cursor:pointer;min-height:44px;display:flex;align-items:center}
+ol.steps{padding-left:22px;margin:4px 0 12px}ol.steps li{margin:6px 0}
+article{padding:16px 0;border-bottom:1px solid var(--line)}
+article p{margin:0 0 6px}
+.why{border-left:4px solid var(--teal);padding-left:12px}
+article a{color:var(--ink);font-size:15px;font-weight:600}
+.subs{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0}
+code{word-break:break-all;font-size:14px}
+.note{color:var(--grey);font-size:14px;margin-top:28px}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>CMA IT daily briefing</h1>
+<p class="date" id="date">Loading today's briefing…</p>
+</header>
+<audio id="audio" controls preload="none"></audio>
+<p class="sub">Listen here, or follow the podcast below so each new episode is waiting on your phone.</p>
+
+<section aria-labelledby="todo-h">
+<h2 id="todo-h">Today's to-do list</h2>
+<p class="sub">Tick items off here, or copy them into Loop.</p>
+<ul class="tasks" id="tasks"></ul>
+<button id="copy">Copy list for Loop</button>
+<p id="copied" role="status"></p>
+<details>
+<summary>How to move these to-dos into Loop</summary>
+<ol class="steps">
+<li>Tap <strong>Copy list for Loop</strong> above.</li>
+<li>Open Microsoft Loop (the app, or loop.cloud.microsoft in a browser) and go to the page where you keep your to-dos.</li>
+<li>Type <strong>/</strong> and choose <strong>Checklist</strong>. Choose <strong>Task list</strong> instead if you want to assign items to people and give them due dates.</li>
+<li>Paste. Each line becomes its own item.</li>
+</ol>
+<p class="sub">If the button says your phone blocked copying, press and hold the text box that appears, choose Select All, then Copy, and paste as above.</p>
+</details>
+</section>
+
+<section aria-labelledby="stories-h">
+<h2 id="stories-h">Today's stories</h2>
+<div id="list"></div>
+</section>
+
+<section aria-labelledby="sub-h">
+<h2 id="sub-h">Follow the podcast</h2>
+<p class="sub">Tap the button for your podcast app. Spotify can't add shows like this one.</p>
+<div class="subs">
+<a class="b" href="podcast://happytrails299.github.io/morning-briefing-k7q3x/it/feed.xml">Apple Podcasts</a>
+<a class="b s" href="overcast://x-callback-url/add?url=https%3A%2F%2Fhappytrails299.github.io%2Fmorning-briefing-k7q3x%2Fit%2Ffeed.xml">Overcast</a>
+<a class="b s" href="pktc://subscribe/happytrails299.github.io/morning-briefing-k7q3x/it/feed.xml">Pocket Casts</a>
+</div>
+<p class="sub">Or add this address in your app's "add by URL" option:<br><code>https://happytrails299.github.io/morning-briefing-k7q3x/it/feed.xml</code></p>
+</section>
+<p class="note">A new briefing is ready by 6 a.m. Central each day. Written from reputable sources; follow the links for full detail. Please don't share this link outside the firm.</p>
+</main>
+<script>
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+fetch('today.json',{cache:'no-store'}).then(r=>r.json()).then(D=>{
+ document.getElementById('date').textContent=D.date+(D.minutes?' · about '+D.minutes+' minutes':'');
+ document.getElementById('audio').src=D.mp3;
+ document.getElementById('list').innerHTML=D.sections.map(s=>`<h3 style="margin-top:22px;color:var(--teal)">${esc(s.name)}</h3>`+s.items.map(it=>`<article><h3>${esc(it.h)}</h3><p>${esc(it.t)}</p>${it.w?`<p class="why">${esc(it.w)}</p>`:''}<a href="${esc(it.u)}">${esc(it.s)}</a></article>`).join('')).join('');
+ const A=D.actions||[];const key='it-done-'+(D.v||D.date);let done={};try{done=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){}
+ const ul=document.getElementById('tasks');
+ ul.innerHTML=A.map((a,i)=>`<li${done[i]?' class="done"':''}><input type="checkbox" id="t${i}"${done[i]?' checked':''}><label for="t${i}">${esc(a)}</label></li>`).join('');
+ ul.querySelectorAll('input').forEach((x,i)=>x.addEventListener('change',()=>{done[i]=x.checked;x.closest('li').classList.toggle('done',x.checked);try{localStorage.setItem(key,JSON.stringify(done))}catch(e){}}));
+ const text=A.join('\n'),cb=document.getElementById('copy'),msg=document.getElementById('copied');
+ cb.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(text);msg.textContent='Copied. In Loop, type / , choose Checklist, then paste.';return;}catch(e){}
+  let t=document.getElementById('copybox');if(!t){t=document.createElement('textarea');t.id='copybox';t.readOnly=true;t.value=text;cb.after(t);}
+  t.focus();t.select();t.setSelectionRange(0,text.length);let ok=false;try{ok=document.execCommand('copy')}catch(e){}
+  msg.textContent=ok?'Copied. In Loop, type / , choose Checklist, then paste.':'Your phone blocked copying. Press and hold the text below, choose Select All, then Copy.';
+ });
+}).catch(()=>{document.getElementById('date').textContent="Today's briefing didn't load. Try again in a minute.";});
+</script>
+</body>
+</html>

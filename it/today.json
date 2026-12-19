@@ -1,0 +1,120 @@
+{
+ "date": "Saturday 19 December 2026",
+ "speak_actions": true,
+ "intro": "Good morning. Here is the CMA IT daily briefing for Saturday, December the nineteenth. Today: CISA adds ten exploited flaws, including two in Acronis Backup and eight in Mitel MiCollab. For Microsoft 365, a check for rogue devices planted through device code phishing, and Copilot billing dates to confirm with the reseller. For Claude, a new sharing page that is on by default for Team plans. Then holiday voice and video scams to brief staff on, and a closing story from science. The to-do list is at the end.",
+ "sections": [
+  {
+   "name": "Act today",
+   "items": [
+    {
+     "h": "Acronis Backup and Mitel MiCollab flaws added to CISA's exploited list",
+     "t": "On December the eighteenth, CISA added ten vulnerabilities to its Known Exploited Vulnerabilities catalog, based on evidence of active exploitation. Two are in Acronis Backup, including CVE twenty twenty six, one five two zero seven zero, an improper authorization flaw. Acronis rates both eight point eight, in advisories SEC one two seven seven eight and SEC one two seven six five, published December the seventeenth. Eight are in Mitel MiCollab, covered by Mitel advisory MISA twenty twenty six, zero zero one five, now at revision three. The most severe, CVE twenty twenty six, one four six eight six eight, is a file upload flaw rated nine point nine. Another, CVE twenty twenty six, one four six eight eight eight, lets an unauthenticated attacker who knows an active conference call ID run commands on MiCollab versions through ten point three point zero point eighteen. Federal agencies have until December the twenty first for the Mitel flaws.",
+     "w": "Why it matters: backup is our last line against ransomware, and attackers target backup consoles first. What to do: confirm whether we, or our managed service provider, run Acronis Backup or Acronis Cyber Protect in any form. If we run it, apply the fixes in SEC one two seven seven eight and SEC one two seven six five, and make sure the management console is not reachable from the internet. If we run Mitel MiCollab, patch per MISA twenty twenty six, zero zero one five and review its logs for unexpected uploads.",
+     "s": "CISA; Mitel and Acronis advisories, via Brandefense and security press",
+     "u": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+    }
+   ]
+  },
+  {
+   "name": "Microsoft 365 and Copilot",
+   "items": [
+    {
+     "h": "Device code phishing plants rogue devices in Entra ID",
+     "t": "Huntress reported earlier this month that a device code phishing campaign registered four hundred sixty eight rogue Windows devices in the Entra ID tenants of three hundred five organizations during November. Once registered, a rogue device gets a Primary Refresh Token, which can survive a password reset. Every rogue device was named with the prefix M H dash, followed by sixteen uppercase hexadecimal characters. Huntress advises deleting the rogue devices first, then revoking sessions and resetting credentials. Organizations with Entra ID P one or higher can block device code sign-in with Conditional Access.",
+     "w": "Why it matters: this pairs with the Hostile Harbor kit from Friday. In both, a password reset alone leaves the attacker inside. What to do: search Entra ID devices for names starting with M H dash and for any device registered recently that nobody recognizes. Check whether our licensing includes Conditional Access, and if so, plan a policy blocking device code flow for everyone who does not need it. Add device removal as step one in the account compromise runbook.",
+     "s": "Huntress research, via Help Net Security and BleepingComputer",
+     "u": "https://helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing"
+    },
+    {
+     "h": "Copilot Business: promotion and usage billing dates conflict",
+     "t": "A Microsoft Partner Center notice says the Copilot Business promotion is extended through June twenty twenty seven. The reseller Sherweb describes a fifteen percent promotion ending December the thirty first, and says usage-based billing will be on by default for new Copilot Business subscriptions bought through resellers from January twenty twenty seven, rather than December the first.",
+     "w": "Why it matters: any license change in the next two weeks could land on different pricing, and default-on usage billing could create charges finance has not budgeted. What to do: ask our reseller in writing which promotion offer applies to our tenant and its end date, and whether usage billing will be on for any new or renewed subscription. Pass the answer to the managing partner for finance.",
+     "s": "Microsoft Partner Center announcements; Sherweb, reseller blog",
+     "u": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december"
+    }
+   ]
+  },
+  {
+   "name": "Claude for Business",
+   "items": [
+    {
+     "h": "Explore sharing page is on by default for Team plans",
+     "t": "Anthropic launched Explore on December the fifteenth, a page where colleagues can find tools and creations others have built with Claude. Team and Enterprise organizations each get their own page. Reporting by nine to five Mac says it is enabled by default for Team accounts, while Enterprise owners must switch it on. This is secondary coverage; Anthropic's own documentation was not checked.",
+     "w": "Why it matters: anything the pilot group builds and shares could be visible across the firm's Claude account, which matters if a tool was built around a client's assessment or coaching data. What to do: confirm which plan our pilot is on, check in the Claude admin settings whether Explore is on, and decide whether to keep it on for the pilot. If it stays on, tell the pilot group that shared tools must contain no client data.",
+     "s": "9to5Mac, secondary",
+     "u": "https://9to5mac.com/2026/12/15/anthropic-launches-explore-for-sharing-claude-tools-at-work/"
+    }
+   ]
+  },
+  {
+   "name": "AI governance and data protection",
+   "items": [
+    {
+     "h": "Colorado's AI notice law starts in under two weeks",
+     "t": "Law firm summaries say Colorado's replacement AI law, which swapped risk programs and impact assessments for notice and disclosure duties, takes effect on January the first. Illinois' amendments on AI in employment decisions have been in force since January twenty twenty six, though its proposed notice rules were withdrawn in June and have not been reissued.",
+     "w": "Why it matters: if AI tools touch assessment work used in hiring or promotion decisions, the firm will need to say which tools and how. IT is the one who knows. What to do: keep a short inventory of every AI tool in use, including Copilot, Claude and any features inside assessment platforms, with what data each one touches. Have it ready for counsel.",
+     "s": "Constangy; Paul Hastings; Seyfarth, law firm summaries",
+     "u": "https://www.constangy.com/newsroom/newsletters/ai-across-the-employment-life-cycle-where-employers-stand-heading-into-2027"
+    }
+   ]
+  },
+  {
+   "name": "People and help desk",
+   "items": [
+    {
+     "h": "Holiday scams use cloned voices and live fake video",
+     "t": "Better Business Bureau holiday lists put AI voice cloning at the top: callers impersonating a relative or colleague and asking for money urgently. The FBI's El Paso office spoke about AI-driven holiday scams on December the eighteenth. A Google fraud advisory is reported to describe scammers using live face-swapping and voice cloning to appear briefly on video calls.",
+     "w": "Why it matters: over the holidays, with people out of office, a fake call from a partner asking for a payment or a password reset is more convincing. What to do: send staff a short note before the break. A voice or video call is not proof of identity. Payment changes and urgent money requests get a call back on a known number. The help desk does not reset passwords or multi-factor methods on the strength of a phone call alone.",
+     "s": "Better Business Bureau, via WTMJ; FBI El Paso, via KVIA; Security Boulevard",
+     "u": "https://securityboulevard.com/2026/12/a-video-call-no-longer-proves-who-youre-talking-to-how-to-spot-this-seasons-ai-scams/"
+    }
+   ]
+  },
+  {
+   "name": "Also worth knowing",
+   "items": [
+    {
+     "h": "Candidates use AI on unproctored assessments",
+     "t": "Korn Ferry says nearly one in four candidates used generative AI on an unproctored assessment, and it is adding a detection flag to its platform.",
+     "w": "Watch: the assessment team may ask about proctoring or browser controls for remote testing.",
+     "s": "Korn Ferry Institute, company-published",
+     "u": "https://www.kornferry.com/institute/can-we-tell-when-ai-takes-an-assessment"
+    },
+    {
+     "h": "Microsoft and Amazon join the White House AI safety pact",
+     "t": "The accord is voluntary, with no regulator and no penalties; Anthropic signed in September.",
+     "w": "Watch: no change to vendor due diligence; contract terms still matter more.",
+     "s": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
+    }
+   ]
+  },
+  {
+   "name": "The good side of AI",
+   "items": [
+    {
+     "h": "AI biology ideas opened up for scientists to test",
+     "t": "Anthropic published Claude Conjectures, about two hundred seventy candidate biology discoveries found by Claude agents in public genome and protein data, and is offering up to one hundred million dollars for academic and nonprofit labs to test them. Four of twenty four tested so far behaved as predicted. These are the company's claims, covered by Nature.",
+     "w": "Why it's encouraging: the ideas are published openly, admitted to be unproven, and handed to independent scientists to check.",
+     "s": "Anthropic, company claims; Nature",
+     "u": "https://www.nature.com/articles/d41586-026-04156-y"
+    }
+   ]
+  }
+ ],
+ "actions": [
+  "Confirm whether we or our managed service provider run Acronis Backup, and if so apply advisories SEC-12778 and SEC-12765",
+  "Confirm whether we run Mitel MiCollab, and if so patch per advisory MISA-2026-0015",
+  "Search Entra ID devices for names starting MH- and any recently registered device nobody recognizes",
+  "Add rogue device removal and session revocation as the first steps in the account compromise runbook",
+  "Check whether our licensing includes Conditional Access and plan a policy blocking device code sign-in",
+  "Check whether Claude Explore is on for our account and decide with the pilot lead whether to keep it",
+  "Ask our reseller in writing which Copilot promotion applies, its end date, and whether usage billing will be on",
+  "Send staff a holiday note: verify payment and reset requests by calling back on a known number",
+  "Start a one-page inventory of AI tools in use and the data each touches, ready for counsel"
+ ],
+ "outro": "That's the IT briefing. Have a good day.",
+ "minutes": 11,
+ "v": "1797680889",
+ "mp3": "episodes/2026-12-19-1148.mp3"
+}

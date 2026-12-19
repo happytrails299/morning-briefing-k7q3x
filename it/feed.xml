@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+ <channel>
+  <title>CMA IT daily briefing</title>
+  <link>https://happytrails299.github.io/morning-briefing-k7q3x/it/</link>
+  <description>A daily AI and security briefing for IT: what changed, why it matters, and what to do today.</description>
+  <language>en-us</language>
+  <itunes:author>CMA IT daily briefing</itunes:author>
+  <itunes:image href="https://happytrails299.github.io/morning-briefing-k7q3x/it/cover.png"/>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>
+  <item>
+   <title>Saturday 19 December 2026: Acronis Backup and Mitel MiCollab flaws added to CISA&#x27;s exploited list</title>
+   <description>Good morning. Here is the CMA IT daily briefing for Saturday, December the nineteenth. Today: CISA adds ten exploited flaws, including two in Acronis Backup and eight in Mitel MiCollab. For Microsoft 365, a check for rogue devices planted through device code phishing, and Copilot billing dates to confirm with the reseller. For Claude, a new sharing page that is on by default for Team plans. Then holiday voice and video scams to brief staff on, and a closing story from science. The to-do list is at the end.
+
+To-do list:
+[ ] Confirm whether we or our managed service provider run Acronis Backup, and if so apply advisories SEC-12778 and SEC-12765
+[ ] Confirm whether we run Mitel MiCollab, and if so patch per advisory MISA-2026-0015
+[ ] Search Entra ID devices for names starting MH- and any recently registered device nobody recognizes
+[ ] Add rogue device removal and session revocation as the first steps in the account compromise runbook
+[ ] Check whether our licensing includes Conditional Access and plan a policy blocking device code sign-in
+[ ] Check whether Claude Explore is on for our account and decide with the pilot lead whether to keep it
+[ ] Ask our reseller in writing which Copilot promotion applies, its end date, and whether usage billing will be on
+[ ] Send staff a holiday note: verify payment and reset requests by calling back on a known number
+[ ] Start a one-page inventory of AI tools in use and the data each touches, ready for counsel
+
+- Acronis Backup and Mitel MiCollab flaws added to CISA&#x27;s exploited list (CISA; Mitel and Acronis advisories, via Brandefense and security press): https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog
+- Device code phishing plants rogue devices in Entra ID (Huntress research, via Help Net Security and BleepingComputer): https://helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing
+- Copilot Business: promotion and usage billing dates conflict (Microsoft Partner Center announcements; Sherweb, reseller blog): https://learn.microsoft.com/en-us/partner-center/announcements/2026-december
+- Explore sharing page is on by default for Team plans (9to5Mac, secondary): https://9to5mac.com/2026/12/15/anthropic-launches-explore-for-sharing-claude-tools-at-work/
+- Colorado&#x27;s AI notice law starts in under two weeks (Constangy; Paul Hastings; Seyfarth, law firm summaries): https://www.constangy.com/newsroom/newsletters/ai-across-the-employment-life-cycle-where-employers-stand-heading-into-2027
+- Holiday scams use cloned voices and live fake video (Better Business Bureau, via WTMJ; FBI El Paso, via KVIA; Security Boulevard): https://securityboulevard.com/2026/12/a-video-call-no-longer-proves-who-youre-talking-to-how-to-spot-this-seasons-ai-scams/
+- Candidates use AI on unproctored assessments (Korn Ferry Institute, company-published): https://www.kornferry.com/institute/can-we-tell-when-ai-takes-an-assessment
+- Microsoft and Amazon join the White House AI safety pact (CNBC): https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html
+- AI biology ideas opened up for scientists to test (Anthropic, company claims; Nature): https://www.nature.com/articles/d41586-026-04156-y</description>
+   <pubDate>Sat, 19 Dec 2026 11:48:38 +0000</pubDate>
+   <guid isPermaLink="false">it-2026-12-19-1148</guid>
+   <enclosure url="https://happytrails299.github.io/morning-briefing-k7q3x/it/episodes/2026-12-19-1148.mp3" length="3829197" type="audio/mpeg"/>
+   <itunes:duration>638</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Friday 18 December 2026: CISA adds Barracuda, Ping Identity and Drupal flaws</title>
+   <description>Good morning. Here is the CMA IT daily briefing for Friday, December the eighteenth. Today: three more exploited flaws on CISA&#x27;s list, and a phishing kit that takes over Microsoft 365 accounts in seconds. For Copilot, licensing and usage credit changes. For Claude, a security center view of Claude inside Office, private network connections, and new voice features. Then hiring law dates that affect our data handling, and what to tell staff. The to-do list is at the end.
+
+To-do list:
+[ ] Confirm whether we or a provider run Barracuda Email Security Gateway, PingAM or Drupal, and get patch confirmation today
+[ ] Close out the Cisco ASA and Citrix NetScaler patch checks from earlier this week
+[ ] Update the compromised account runbook to revoke sessions and remove unknown sign-in methods, not just reset passwords
+[ ] Review recent Microsoft 365 authentication method registrations for unexpected additions
+[ ] Check whether conditional access can require passkeys for admins, partners and finance staff
+[ ] Confirm with our reseller that no Copilot Credits spending is enabled, and agree a cap with finance
+[ ] Review Claude&#x27;s Security posture page for Office controls and confirm sensitivity labels are respected
+[ ] Send staff a short note on unexpected sign-in prompts and call-back checks for payment changes
+
+- CISA adds Barracuda, Ping Identity and Drupal flaws (CISA; Security Affairs): https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog
+- Hostile Harbor phishing kit hijacks Microsoft 365 accounts (Huntress research, via TechRadar and Security Boulevard): https://www.techradar.com/pro/security/resetting-the-password-is-not-enough-this-new-phishing-kit-can-hijack-microsoft-accounts-in-as-little-as-18-seconds
+- Copilot can be bought standalone; usage credits are coming (Microsoft Partner Center announcements; MetrixData 360; changepilot): https://learn.microsoft.com/en-us/partner-center/announcements/2026-december
+- Microsoft blocks a spoofing trick that passed its own email checks (Guardio, via BleepingComputer and Cybersecurity News): https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/
+- Security center now covers Claude in Word, Excel, PowerPoint and Outlook (Anthropic changelog, company-published): https://claude.com/changelog/security-center-covers-microsoft-365
+- Claude adds voice dictation into any app, and voice-driven tasks (CNBC; TechCrunch): https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/
+- Hiring and assessment law dates heading into twenty twenty seven (Constangy; PYMNTS; ABC News Australia): https://www.constangy.com/newsroom/newsletters/ai-across-the-employment-life-cycle-where-employers-stand-heading-into-2027
+- What to tell staff this week (Huntress; Guardio; FTC guidance as summarized by consumer sources): https://www.techradar.com/pro/security/resetting-the-password-is-not-enough-this-new-phishing-kit-can-hijack-microsoft-accounts-in-as-little-as-18-seconds
+- Agent governance surveys (EY; Ory): https://www.ey.com/en_gl/newsroom/2026/12/ey-survey-organizations-with-connected-ai-agent-controls-more-likely-to-report-greater-savings-and-to-reinvest-in-growth</description>
+   <pubDate>Fri, 18 Dec 2026 11:50:41 +0000</pubDate>
+   <guid isPermaLink="false">it-2026-12-18-1150</guid>
+   <enclosure url="https://happytrails299.github.io/morning-briefing-k7q3x/it/episodes/2026-12-18-1150.mp3" length="3788877" type="audio/mpeg"/>
+   <itunes:duration>631</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Thursday 17 December 2026: Cisco ASA and Firepower VPN flaw, rated ten, exploited since November</title>
+   <description>Good morning. Here is the CMA IT daily briefing for Thursday, December the seventeenth. Today: CISA adds a record twenty two exploited flaws, led by a Cisco firewall bug rated ten out of ten, plus a Citrix flaw hit by what may be an AI agent. In Microsoft 365, Claude models have been switched on inside Copilot for tenants that had not chosen. For Claude for Business, Salesforce goes live and old beta restrictions do not carry over. And for the help desk, a voice cloning company pulls back, and a reminder for staff before the holidays. The to-do list is at the end.
+
+To-do list:
+[ ] Check whether we run Cisco ASA or Firepower and upgrade to a fixed release for the VPN flaw today
+[ ] Review the Cisco device for unexpected accounts or configuration changes after patching
+[ ] Check the Anthropic subprocessor setting in Copilot admin settings, record its value, and confirm data retention is off
+[ ] Bring the Copilot Claude setting to the AI pilot team for a keep or disable decision
+[ ] Compare CISA&#x27;s December sixteenth list against our inventory and ask our backup provider about Veeam console patches
+[ ] Confirm whether we run Citrix NetScaler and that its management interface is not exposed
+[ ] Set Salesforce tool restrictions in Claude before anyone connects, with write and delete tools on ask or blocked
+[ ] Send staff a reminder that payments and resets need a call-back on a known number
+
+- Cisco ASA and Firepower VPN flaw, rated ten, exploited since November (CISA; SecurityWeek; WindowsForum, summarizing Rapid7): https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/
+- The rest of the twenty two: Veeam, F5, Fortinet, Windows and more (CISA; SecurityOnline; Sulat): https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog
+- Citrix NetScaler flaw used by a suspected AI agent (The Hacker News, citing Defused Cyber; SecurityOnline): https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html
+- Claude models enabled by default in Copilot for tenants that had not chosen (Microsoft Learn; Message Center notice via M365 Admin and msmessagecenter; 2toLead): https://learn.microsoft.com/en-us/copilot/microsoft-365/connect-to-ai-subprocessor
+- Salesforce in Claude is generally available; beta restrictions do not carry over (Anthropic changelog and help center, company-published): https://support.claude.com/en/articles/16952184-set-up-salesforce-in-claude-for-your-organization
+- Psychologists&#x27; guidance on AI in assessment report writing (APA Monitor on Psychology): https://www.apa.org/monitor/2026/11-12/ai-psychological-assessment
+- California automated decision rules from January the first (Workable; Sheppard Mullin): https://www.sheppard.com/insights/blogs/the-machine-learning-curve-2026-national-ai-employment-law-updates
+- Voice cloning: one company retreats, the risk does not (Axios; WTMJ, citing the Better Business Bureau; Daily Scout): https://www.axios.com/2026/12/17/speechify-senate-ai-voice-scams-probe
+- Computer-use agents spread to consumers (AI Weekly digest, secondary): https://aiweekly.co/ai-news-today/edition/2026-12-16
+- Copilot usage-based billing still set for January to March (Microsoft Partner Center announcements): https://learn.microsoft.com/en-us/partner-center/announcements/2026-december</description>
+   <pubDate>Thu, 17 Dec 2026 11:49:32 +0000</pubDate>
+   <guid isPermaLink="false">it-2026-12-17-1149</guid>
+   <enclosure url="https://happytrails299.github.io/morning-briefing-k7q3x/it/episodes/2026-12-17-1149.mp3" length="4203453" type="audio/mpeg"/>
+   <itunes:duration>700</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+   <title>Wednesday 16 December 2026: IIS flaw exploited at scale within a day of the patch</title>
+   <description>Good morning. Here is the CMA IT daily briefing for Wednesday, December the sixteenth. Today: attackers used an AI tool to exploit a Microsoft web server flaw within a day of the patch, so we start with what to check on IIS and VMware vCenter. Then Copilot and what it can reach, a new Claude Enterprise setting that needs a decision, and help desk resets in the age of voice clones. The to-do list is at the end.
+
+To-do list:
+[ ] List every IIS server we own or that hosts our data, including ones run by our managed service provider
+[ ] On each IIS server, confirm the December 8 .NET Framework update is installed and the server fully restarted
+[ ] Check those IIS servers for signs of intrusion since December 8, such as unfamiliar web files or new accounts
+[ ] Confirm whether we or a provider run VMware vCenter; if so, apply Broadcom&#x27;s November fix and limit access to the admin network
+[ ] Draft a rule for leadership: critical internet-facing patches installed within 72 hours, with a named owner
+[ ] Review access to SharePoint, Teams and mailboxes holding assessment results and coaching notes, and remove broad groups
+[ ] Confirm our Claude plan; if Auto model routing is available, keep it off until routing data retention is confirmed
+[ ] Make sure help desk password and MFA resets are never approved on voice alone
+[ ] Ask our Microsoft partner whether usage-based Copilot billing will apply to us, and about spending caps
+
+- IIS flaw exploited at scale within a day of the patch (TechCrunch; Reuters, via The Next Web; Infrawatch, as reported; Qualys; Huntress): https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/
+- VMware vCenter flaw added to CISA&#x27;s exploited list (CISA; Security Affairs): https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog
+- The bigger lesson: patch windows are shrinking (TechCrunch; Reuters): https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/
+- Copilot can be steered by email no one has opened (Cato Networks research, company-published; Bleeping Computer): https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/
+- Copilot usage-based billing delayed to early next year (Microsoft Partner Center announcements; Sherweb): https://learn.microsoft.com/en-us/partner-center/announcements/2026-december
+- Claude Enterprise gets an automatic model router (Anthropic changelog, company-published; The Next Web): https://claude.com/changelog/auto-model-router-beta
+- Voice clones are getting past phone checks (Daily Scout security roundup; Tech Times, citing a Minnesota sheriff&#x27;s office): https://www.techtimes.co.uk/ai-voice-scam-fake-bail-money-minnesota-1810935
+- Colorado&#x27;s AI hiring rules still start January the first (Bloomberg Law): https://news.bloomberglaw.com/daily-labor-report/colorado-delays-enforcement-of-ai-hiring-disclosure-law-to-april
+- Dan Martell on AI busywork (Dan Martell, YouTube): https://www.youtube.com/watch?v=j35Rmbqws0M</description>
+   <pubDate>Wed, 16 Dec 2026 13:54:17 +0000</pubDate>
+   <guid isPermaLink="false">it-2026-12-16-1354</guid>
+   <enclosure url="https://happytrails299.github.io/morning-briefing-k7q3x/it/episodes/2026-12-16-1354.mp3" length="3138573" type="audio/mpeg"/>
+   <itunes:duration>523</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+ </channel>
+</rss>
