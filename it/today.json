@@ -1,0 +1,113 @@
+{
+ "date": "Friday 1 January 2027",
+ "intro": "Good morning. Here is the CMA IT daily briefing for Friday, January the first. Happy New Year. Two things come first today. Anthropic has disclosed that Claude chat titles went to an outside vendor, on every plan, including ours. And a flaw in Halo P S A, which many IT service providers use, is under active attack. We also cover a Copilot billing setting to check this month, a report about ChatGPT's desktop app, state rules that start today, and a phishing method that got past email checks. The to-do list is at the end.",
+ "sections": [
+  {
+   "name": "Act today",
+   "items": [
+    {
+     "h": "Halo P S A servers are being attacked, and our providers may run one",
+     "t": "Halo P S A is help desk and customer management software, used by IT service companies. The flaw is C V E 2026, 1 6 0 7 7 7. It lets an attacker in without a password. Huntress says that a public exploit appeared on December the twenty seventh, and that it saw attacks from the twenty eighth. The attack can create administrator keys, reset an administrator's password, and in some cases take over the server. CISA added the flaw to its exploited list yesterday, and the reported federal deadline is this Sunday, January the third. The fixed versions are 2.250.115 on the stable release, and 2.264.9 on the beta release. Halo says that the systems it hosts are patched, with no evidence of compromise.",
+     "w": "Why it matters: most firms our size do not run this themselves. But a provider's ticket system can hold our passwords, network notes and staff details. What to do: ask every outside IT provider, in writing, whether they run their own Halo server. If they do, ask for the version, the date it was patched, and whether they checked for new administrator keys and password resets. If we run Halo ourselves, Huntress agrees with Halo's advice, which is to take an unpatched server offline. Then change any password of ours that was ever placed in a ticket there.",
+     "s": "Huntress; CISA",
+     "u": "https://www.huntress.com/blog/halo2shell-halopsa"
+    }
+   ]
+  },
+  {
+   "name": "Microsoft 365 and Copilot",
+   "items": [
+    {
+     "h": "Check who can ask for pay as you go Copilot features",
+     "t": "An independent Microsoft 365 blog describes a new setting in the admin center, under Copilot, then Settings. It controls who can request features that are billed by use. According to the blog, our current configuration keeps working until the end of January. After that, the new setting takes over, unless an AI administrator changes it. The blog also says that nothing is billed until an admin creates a spending policy. We have not confirmed this in a Microsoft document.",
+     "w": "Why it matters: with Copilot on every desk, requests will reach you whether or not we plan to pay for them. What to do: look for the setting, and note what it is set to now. Decide with finance who may make requests, and who approves them. Then check whether any spending policy already exists, and search Message Center for Microsoft's own notice.",
+     "s": "Topedia, independent blog",
+     "u": "https://blog.topedia.com/posts/new-admin-setting-controls-who-can-request-usage-based-billing-experiences-in-microsoft-copilot"
+    }
+   ]
+  },
+  {
+   "name": "Claude for Business",
+   "items": [
+    {
+     "h": "Claude chat, project and artifact titles were sent to a fraud vendor",
+     "t": "Anthropic's help page says that it unintentionally sent these titles to Sift, a fraud detection company. For Claude on the web and on the desktop, it covers all plans, from June 2024 to December 2026. Full conversations were not shared. But titles can quote a prompt, or be edited by the user. Some page addresses may also have included a prompt, when a link had the prompt already filled in. In limited cases, the phone app shared location. That affects app versions released from September 2025 to July 2026, where the user had allowed location access. The programming interface, and Claude Code in the terminal, were not affected by the title sharing. Anthropic says that Sift is working with it to delete the data promptly. It does not say that this is complete, and its investigation continues.",
+     "w": "Why it matters: Anthropic said that the earlier device check left business accounts out. This one does. A title such as a person's name and the word assessment is confidential by itself. What to do: follow Anthropic's own steps. Have every pilot user refresh open Claude tabs, and restart Claude Desktop. Update the phone app to version 1.260709 or later. Then ask users to list any titles that name a client or a person, and do not let anyone delete chats until our lawyer has answered. Finally, ask Anthropic in writing whether our account was included, and for confirmation when deletion is done.",
+     "s": "Anthropic Help Center; The Hacker News",
+     "u": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+    }
+   ]
+  },
+  {
+   "name": "AI governance and data protection",
+   "items": [
+    {
+     "h": "ChatGPT's Mac app reportedly sent local code, with privacy settings off",
+     "t": "A researcher at a company called Mooth published this yesterday. He tested version 26.1218.102019 on a Mac. He says that when the app was used inside a code project, it sent recent changes to an OpenAI analytics service. That could include files that hold passwords. Later reports say that OpenAI has switched the feature off. Whether Windows was affected is not confirmed.",
+     "w": "Why it matters: ChatGPT is not one of our two approved tools, but somebody may have installed it. What to do: if we have a software inventory, search it for the ChatGPT desktop app. If anyone used it with scripts or code, change any passwords or keys stored in those folders. And remind staff which AI tools are approved.",
+     "s": "Digital Trends; Windows Forum",
+     "u": "https://windowsforum.com/news/openai-disables-chatgpt-desktop-feature-after-git-diffs-sent-despite-opt-outs-windows-impact-unconfirmed.459395/"
+    },
+    {
+     "h": "Colorado and California rules on automated decisions start today",
+     "t": "Both give people rights when automated tools play a part in decisions about hiring, pay or promotion. California's rules apply to larger businesses, so they may reach our clients rather than us. In Colorado, one source says that records must be kept for at least three years.",
+     "w": "Why it matters: clients may ask us how scores are produced, and where the data is kept. What to do: start a simple list of every system that scores, sorts or summarizes assessment data. For each one, write down the vendor, where the data is stored, and how long it is kept. Keep existing records until our lawyer has given an answer on retention.",
+     "s": "Littler; Morgan Lewis",
+     "u": "https://www.morganlewis.com/pubs/2026/12/co-issues-new-rules-on-ai-in-employment-decisions"
+    }
+   ]
+  },
+  {
+   "name": "People and help desk",
+   "items": [
+    {
+     "h": "Phishing that passed the email checks",
+     "t": "Researchers at Guardio reported a weakness in Microsoft 365 email that they call SoftSeal. Attackers used it to send messages that appeared to come from a hundred and one well known brands, and that passed the usual sender checks. Reports differ widely on how many were sent. Microsoft says that it has put a worldwide block in place in Defender for Office 365, and that it found no evidence that anyone got into customer mailboxes or data.",
+     "w": "Why it matters: we often tell people to check the sender. This shows that a correct looking sender is not proof. What to do: change the advice to staff. If a message asks for a sign in, a payment or a change of bank details, do not use its links. Go to the site yourself, or call a number you already have. The start of the year is a good time to say it, because invoices and tax forms are on their way.",
+     "s": "BleepingComputer; Dark Reading",
+     "u": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
+    }
+   ]
+  },
+  {
+   "name": "Also worth knowing",
+   "items": [
+    {
+     "h": "Claude users have filed a lawsuit over the device check",
+     "t": "The proposed class action was filed on Wednesday in California. It covers personal plans, and the claims have not been tested in court.",
+     "w": "Why it matters: staff may ask about it. What to do: tell them that business accounts were not part of that check, according to Anthropic, but that the chat title problem is separate, and does include us.",
+     "s": "Tom's Hardware",
+     "u": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27"
+    }
+   ]
+  },
+  {
+   "name": "The good side of AI",
+   "items": [
+    {
+     "h": "A possible antibiotic, chosen from fifty million ideas",
+     "t": "At the University of Pennsylvania, researchers used AI to design fifty million small molecules, and then made the sixty best. One of them got inside human cells in the laboratory, and reduced the bacteria hiding there. In mice, it cut a skin infection by ninety nine percent within a day. It has not been tested in people.",
+     "w": "Why it is encouraging: AI narrowed an impossible search, and careful people did the experiments that count.",
+     "s": "Penn Engineering; Nature Chemical Biology",
+     "u": "https://www.engineering.upenn.edu/stories/ai-designed-peptide-fights-bacteria-hiding-inside-human-cells/"
+    }
+   ]
+  }
+ ],
+ "speak_actions": true,
+ "actions": [
+  "Ask every IT provider in writing whether they run their own HaloPSA server, and when it was patched",
+  "Have all pilot users refresh Claude tabs, restart Claude Desktop, and update the Claude phone app",
+  "Ask pilot users to list Claude titles that name a client or a person, without deleting anything",
+  "Ask Anthropic in writing whether our account was included, and when deletion at Sift will be confirmed",
+  "Change any password of ours that a provider running an unpatched Halo server may have held",
+  "Search our computers for the ChatGPT desktop app, and remind staff which AI tools are approved",
+  "Check the Copilot setting for usage billing requests, and look for any existing spending policy",
+  "Tell staff that a correct looking sender is not proof, and to go to websites directly",
+  "Start a list of every system that scores or stores assessment data, with its vendor and retention period"
+ ],
+ "outro": "That's the IT briefing. Have a good day.",
+ "minutes": 10,
+ "v": "1798804038",
+ "mp3": "episodes/2027-01-01-1147.mp3"
+}

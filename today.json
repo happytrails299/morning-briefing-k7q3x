@@ -1,0 +1,120 @@
+{
+ "date": "Friday 1 January 2027",
+ "intro": "Good morning. Here is your AI briefing for Friday, January the first. Happy New Year. The top story today needs your attention. Anthropic says it sent the titles of Claude chats to an outside company for two and a half years, and this time business plans are included. Also today: what the research says about young people and hiring. A trial that put human coaches against a chatbot. Colorado's and California's rules on automated decisions, both in force this morning. A serious flaw in software that many IT providers use. And we finish with a new kind of antibiotic.",
+ "sections": [
+  {
+   "name": "The big picture",
+   "items": [
+    {
+     "h": "Claude chat titles went to an outside company, on every plan",
+     "t": "Anthropic disclosed this on New Year's Eve, after an outside researcher raised it. Its own help page says that it sent the titles of chats, projects and artifacts to Sift, a company it uses to detect fraud. It calls this unintentional, and says Sift did not need the data. For Claude on the web and on the desktop, it covers all plans, from June 2024 to December 2026. Full conversations were not shared. But titles can quote what somebody typed, and people can edit them. Some web addresses could also contain part of a prompt. In limited cases, the phone app shared location. Anthropic says that Sift does not train its models on the titles, and is working to delete the data. It has not said that the deletion is finished.",
+     "w": "Why it matters to you: this is different from the device check we covered this week. Anthropic said that one left business accounts out. This one includes them. Claude usually writes the title itself, so a chat about an executive's assessment could carry that person's name. What to do: ask the pilot team and the VP-PRP group to look through their chat and project titles for names of clients or people being assessed. Make a list before anyone deletes anything. Then ask your lawyer whether any client contract calls for a notice. Until you have answers, keep client names out of Claude altogether.",
+     "s": "Anthropic Help Center; The Hacker News; Forbes",
+     "u": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+    },
+    {
+     "h": "The evidence grows that AI is slowing the hiring of beginners",
+     "t": "Several recent studies point the same way. Stanford researchers, as reported by Reuters, found that employment of young workers in the jobs most exposed to AI was nineteen percent lower than it would otherwise have been. A study from MIT and Microsoft followed about five thousand four hundred large companies that adopted an AI coding assistant. Their hiring of programmers fell by twenty nine percent. But the picture is mixed. In a survey by Strada, more than sixty percent of the employers that use AI the most said it had increased their entry level hiring. And the researchers warn that these links do not prove that AI is the cause.",
+     "w": "Why it matters to you: if companies hire fewer beginners, they will have fewer people ready to lead in ten years. That is a succession planning problem, and succession planning is one of your services. What to do: ask the VP-PRP group one question. Which tasks taught you your judgment, and is AI now doing them for our newest people? Their answers could become a useful conversation with clients.",
+     "s": "Quartz; Inc.; secondary summaries of the studies",
+     "u": "https://qz.com/economists-ai-slower-entry-level-hiring-studies-122126"
+    }
+   ]
+  },
+  {
+   "name": "Your market",
+   "items": [
+    {
+     "h": "In one careful trial, human coaches helped and the chatbot mostly did not",
+     "t": "This is background from 2026, not breaking news. Researchers Erik de Haan, Nicky Terblanche and Kenneth Nowack studied a hundred and fourteen leaders at a multinational education organization. Each was assigned at random to an accredited human coach, an AI chatbot coach, or a waiting list. According to published summaries, those with human coaches made more progress on their goals, and felt less stress. On most measures, the chatbot group did about the same as people who had no coaching at all. One summary says that nine people never even started with the chatbot. We have read summaries, not the full paper. And an earlier study, from 2022, found that AI and human coaches were about equal on reaching goals.",
+     "w": "Why it matters to you: this is better evidence than most of what the AI coaching companies offer. It is also one trial, with one chatbot, in one organization. So use it with care, and do not claim that it settles the matter. What to do: ask your coaching lead to read the full paper. Then write one honest paragraph that your consultants can use when a client asks why they should not just use an AI coach.",
+     "s": "Human Resource Development International, via secondary summaries",
+     "u": "https://doi.org/10.1080/13678868.2026.2633990"
+    }
+   ]
+  },
+  {
+   "name": "Running the business",
+   "items": [
+    {
+     "h": "Two states' rules on automated decisions are in force today",
+     "t": "Colorado's law, which we covered this week, starts today. So does a set of California privacy rules. Law firms say that covered employers must now tell people before they use automated tools for decisions such as hiring, pay or promotion. They must explain the decision if asked. And in most cases, they must offer a way to opt out, or to appeal to a human being. The California rules apply to larger businesses. One guide puts the revenue threshold at about twenty eight and a half million dollars.",
+     "w": "Why it matters to you: your firm may well fall below California's line, but many of your clients will not. If your assessment feeds into one of their promotion decisions, they may start asking how your scores and reports are produced. Your answer is a strong one. Psychologists write every report, and psychologists review every report. What to do: have that answer ready on one page, including exactly where any software does the scoring. Ask your lawyer to check it against both states' rules.",
+     "s": "Littler; Gordon Rees; Morgan Lewis",
+     "u": "https://www.littler.com/news-analysis/asap/californias-long-awaited-final-regulations-automated-decisionmaking-create-new"
+    }
+   ]
+  },
+  {
+   "name": "Security watch, at work",
+   "items": [
+    {
+     "h": "A flaw in software that IT providers use is under attack",
+     "t": "The product is called Halo P S A. IT service companies use it to run their help desks and keep customer records. The security firm Huntress says that a working attack was published on December the twenty seventh, and that real attacks followed the next day. An attacker can become an administrator without a password. Yesterday the federal cyber agency, CISA, added it to its list of flaws under attack, and the reported deadline for federal agencies is this Sunday. Halo says that the systems it hosts itself are repaired, and show no sign of a break in. The danger is for companies that run their own copy.",
+     "w": "Why it matters to you: you may never have heard of Halo, but a provider you rely on might use it. Their help desk records could include your passwords, your staff names and your network details. What to do: have your IT leader ask each outside provider two questions. Do you run your own copy of Halo? And if so, when did you repair it, and did you check for signs of a break in?",
+     "s": "Huntress; CISA",
+     "u": "https://www.huntress.com/blog/halo2shell-halopsa"
+    },
+    {
+     "h": "ChatGPT's desktop app sent files it should not have, a researcher says",
+     "t": "The researcher published his findings yesterday. He says that the Mac version sent pieces of local computer code to OpenAI, even with both privacy settings switched off. Later reports say that OpenAI has turned the feature off. We have not seen a full statement from OpenAI, and it is unclear whether Windows was affected.",
+     "w": "Why it matters to you: put this beside the Claude story. In one week, two leading AI companies have been found sending out more than their customers expected. A privacy switch is a promise, not a proof. What to do: for the pilot, score Claude and Copilot on the same three things. What leaves our computers, who else receives it, and how quickly does the vendor tell us when something goes wrong?",
+     "s": "Digital Trends; Windows Forum, secondary reports of research by Mooth",
+     "u": "https://www.digitaltrends.com/computing/chatgpt-mac-app-made-your-privacy-switches-look-pretty-useless-for-protecting-local-code/"
+    }
+   ]
+  },
+  {
+   "name": "Security watch, at home",
+   "items": [
+    {
+     "h": "If your retirement account went dark for twelve days",
+     "t": "That happened last month to customers of Principal Financial Group, which serves about eleven million people. It found suspicious activity on December the second, and took its systems offline the next day. Its chief executive said that core services were back by December the fifteenth. She also said there were signs that AI was involved, though that detail rests on thinner reporting.",
+     "w": "Why it matters to you: the lesson is about access, and not about panic. What to do: this weekend, save a current statement from each retirement and investment account. Keep some emergency money at a second bank. And if you hear about an outage, go to the company's website yourself. Do not trust a call or a text that offers to help.",
+     "s": "The Record; InvestmentNews; Crypto Briefing, citing CNBC",
+     "u": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers"
+    }
+   ]
+  },
+  {
+   "name": "Also worth knowing",
+   "items": [
+    {
+     "h": "Claude users have gone to court",
+     "t": "Two subscribers filed a proposed class action in California on Wednesday, over the hidden device check in Claude's desktop app. These are claims, not findings, and the proposed classes cover personal plans.",
+     "w": "Why it matters to you: nothing to do, but ask the pilot team to watch what comes out in court.",
+     "s": "Tom's Hardware",
+     "u": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27"
+    }
+   ]
+  },
+  {
+   "name": "The good side of AI",
+   "items": [
+    {
+     "h": "A new kind of antibiotic, chosen from fifty million ideas",
+     "t": "Some bacteria survive treatment by hiding inside our own cells, where many drugs cannot follow. At the University of Pennsylvania, a team led by C\u00e9sar de la Fuente used AI to imagine fifty million small molecules that might both kill bacteria and get inside human cells. They made sixty of them. One, called Turingcin 46, entered human cells in the laboratory, and reduced the bacteria hiding there. In mice with infected skin, it cut the bacteria by ninety nine percent within a day. The work appeared two weeks ago in Nature Chemical Biology. It has not been tested in people, and most early drugs never get that far.",
+     "w": "Why it is encouraging: nobody could test fifty million molecules by hand. AI narrowed the search, and then careful people did the experiments. It is a hopeful way to begin a year.",
+     "s": "Penn Engineering; Nature Chemical Biology",
+     "u": "https://www.engineering.upenn.edu/stories/ai-designed-peptide-fights-bacteria-hiding-inside-human-cells/"
+    }
+   ]
+  }
+ ],
+ "todo": "One thing to do today: send the pilot team and the VP-PRP group a short note. Ask them to keep client names out of Claude for now, and to list any chat or project titles that already contain one.",
+ "actions": [
+  "Tell the pilot team and VP-PRP group to keep client names out of Claude, and list any titles containing one",
+  "Ask our lawyer whether the Claude title disclosure triggers notice duties under any client contract",
+  "Ask Anthropic in writing whether our account's titles reached Sift, and when deletion will be confirmed",
+  "Ask our IT leader to find out whether any provider runs its own copy of HaloPSA",
+  "Ask the coaching lead to read the 114-leader coaching trial and draft one honest paragraph for client conversations",
+  "Write a one-page explanation of how our assessment reports are produced, and have our lawyer check it",
+  "Ask the VP-PRP group which early tasks built their judgment, and whether AI now does them",
+  "Score Claude and Copilot on what data leaves, who receives it, and how fast problems are disclosed",
+  "Update the Claude app on my phone and save current statements from my retirement and investment accounts"
+ ],
+ "outro": "That's your briefing. Have a good day.",
+ "minutes": 11,
+ "v": "1798804038",
+ "mp3": "episodes/2027-01-01-1147.mp3"
+}
